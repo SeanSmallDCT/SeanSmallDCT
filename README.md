@@ -1,4 +1,15 @@
-## Hi there 👋
+<h1>Hi, I'm Sean! <br/><a href="https://www.linkedin.com/in/seanjsmall">Data Center Technician</a></h1>
+
+<h2>👨‍💻 Data Center Technician Projects:</h2>
+<!--
+  - [27U Rack and Stack](https://github.com/)
+-->
+
+<h2> 🤳 Connect with me:</h2>
+
+[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+
+[linkedin]: https://www.linkedin.com/in/seanjsmall
 
 <!--
 **SeanSmallDCT/SeanSmallDCT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
